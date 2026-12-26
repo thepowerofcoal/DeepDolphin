@@ -5,13 +5,13 @@
 **Linux / macOS**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/huyedits/DeepDolphin/main/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/thepowerofcoal/DeepDolphin/main/setup.sh | bash
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-iwr -UseB https://raw.githubusercontent.com/huyedits/DeepDolphin/main/install.ps1 -OutFile install.ps1
+iwr -UseB https://raw.githubusercontent.com/thepowerofcoal/DeepDolphin/main/install.ps1 -OutFile install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
@@ -27,7 +27,7 @@ Add the PyTorch backend with `... | bash -s -- --full` (Linux/macOS) or
 
 - Full guide: [INSTALL.md](INSTALL.md)
 - Platform matrix: [docs/PLATFORMS.md](docs/PLATFORMS.md)
-- Weights: [Hugging Face](https://huggingface.co/datasets/HuyEdits/DeepDolphin-DART)
+- Weights: [Hugging Face](https://huggingface.co/datasets/thepowerofcarbon/DeepDolphin-DART)
 
 Then:
 
